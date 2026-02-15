@@ -1,0 +1,9 @@
+# Директории
+node_modules/
+dist/
+coverage/
+
+# Файлы
+.DS_Store
+*.log
+.env
